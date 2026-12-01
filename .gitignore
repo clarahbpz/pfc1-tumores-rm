@@ -1,0 +1,10 @@
+dados/
+artefatos/
+modelos/
+figuras/
+anotacao/
+*.pt
+*.npy
+__pycache__/
+.ipynb_checkpoints/
+.venv/

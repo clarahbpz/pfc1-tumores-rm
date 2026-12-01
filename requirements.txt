@@ -1,0 +1,15 @@
+# Ambiente usado no pipeline (Google Colab, GPU T4). No Colab, torch e torchvision já vêm instalados.
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.218
+numpy==2.4.6
+pandas==2.2.3
+scipy
+scikit-learn
+opencv-python-headless
+pillow
+matplotlib
+kagglehub
+huggingface_hub
+pyarrow
+torchmetrics
