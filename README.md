@@ -16,7 +16,6 @@ notebooks/
   pipeline/   00–06: pipeline final, no Google Colab (GPU T4), com a base do artigo
 pfc_utils.py  biblioteca comum dos notebooks 01–06
 docs/         data card, model card e regras de anotação
-texto/        texto de qualificação (PDF, modelo IEEE)
 ```
 
 | Notebook | O que faz |
