@@ -62,4 +62,4 @@ As imagens **não** estão neste repositório: elas são baixadas das fontes ori
 
 ## Declaração de uso de IA
 
-Este trabalho contou com o auxílio do assistente Claude (Anthropic), como ferramenta de apoio na elaboração e no aprimoramento do código dos notebooks e da `pfc_utils.py`, em explicações de estudo e na redação e revisão do texto. Os autores executaram todos os notebooks, fizeram a anotação manual e a revisão dos pseudo-rótulos, tomaram as decisões metodológicas com o orientador e conferiram os resultados.
+Este trabalho contou com o auxílio do assistente Claude (Anthropic), como ferramenta de apoio na elaboração e no aprimoramento do código dos notebooks e da `pfc_utils.py`, em explicações de estudo e na revisão do texto. Os autores executaram todos os notebooks, fizeram a anotação manual e a revisão dos pseudo-rótulos, tomaram as decisões metodológicas com o orientador e conferiram os resultados.
