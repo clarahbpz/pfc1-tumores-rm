@@ -1,0 +1,15 @@
+# PFC1 — dependências (Python 3.10 a 3.12)
+numpy
+scipy
+matplotlib
+pandas
+pillow
+scikit-image
+pooch            # baixa a MRI de exemplo do scikit-image (notebook 00)
+scikit-learn
+h5py             # lê os .mat da base do Figshare (notebook 02)
+torch
+torchvision
+torchmetrics     # mAP (notebook 03)
+pycocotools      # backend do mAP (notebook 03)
+ipykernel        # para o VS Code rodar os notebooks
